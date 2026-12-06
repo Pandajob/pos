@@ -1015,7 +1015,10 @@ checkoutBtn.addEventListener(\'click\', function() {
                             && (method === \'cash\' || creditDep > 0);
         // ขายเชื่อแบบไม่มีมัดจำ = ไม่ได้รับเงินเลย — ไม่ต้องเด้งลิ้นชัก
         const noCashAtAll = method === \'credit\' && creditDep <= 0;
-        if (agentToken && autoOpen && !noCashAtAll && !slipWillPop) {
+        // ตัวเลือก "ไม่เปิดลิ้นชักเมื่อรับเงินพอดี" — เงินสดที่ไม่มีเงินทอน
+        const skipExact  = \'' . setting('drawer_skip_exact', '0') . '\' === \'1\';
+        const exactCash  = method === \'cash\' && (parseFloat(paid) || 0) - total < 0.005;
+        if (agentToken && autoOpen && !noCashAtAll && !slipWillPop && !(skipExact && exactCash)) {
           // ต้อง "รอ" ให้คำสั่งเปิดลิ้นชักไปถึง agent ก่อนค่อยเปลี่ยนหน้า (เพดาน 1.5 วิ)
           // ยิงทิ้งไว้เฉย ๆ ไม่ได้ — browser จะยกเลิก request ที่ยังวิ่งอยู่ตอน redirect
           // และ keepalive ใช้กับ request ข้าม origin ที่มี header พิเศษไม่ได้ในบางเบราว์เซอร์ (fail ทุกครั้ง)

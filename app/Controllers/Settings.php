@@ -112,7 +112,7 @@ class Settings extends BaseController
                  'low_stock_threshold', 'printer_type', 'auto_print', 'printer_paper',
                  'bill_font_color', 'bill_font_size',
                  'bill_fs_shopname', 'bill_fs_meta', 'bill_fs_items', 'bill_fs_total', 'bill_fs_footer',
-                 'agent_token', 'agent_port', 'agent_open_on_checkout',
+                 'agent_token', 'agent_port', 'agent_open_on_checkout', 'drawer_skip_exact',
                  'print_mode', 'receipt_printer'];
         foreach ($keys as $key) {
             $val = $this->request->getPost($key);

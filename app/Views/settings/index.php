@@ -436,6 +436,16 @@
                   เปิดลิ้นชักอัตโนมัติหลัง Checkout
                 </label>
               </div>
+              <div class="form-check form-switch mt-2">
+                <input type="hidden" name="drawer_skip_exact" value="0">
+                <input class="form-check-input" type="checkbox"
+                       name="drawer_skip_exact" value="1" id="drawer_skip_exact"
+                       style="width:3rem;height:1.5rem"
+                       <?= ($settings['drawer_skip_exact'] ?? '0') === '1' ? 'checked' : '' ?>>
+                <label class="form-check-label fw-semibold ms-2" for="drawer_skip_exact">
+                  ไม่เปิดลิ้นชักเมื่อรับเงินพอดี (ไม่มีเงินทอน)
+                </label>
+              </div>
               <div class="alert alert-info border-0 small p-2 mt-2 mb-0">
                 <i class="bi bi-info-circle me-1"></i>
                 ต้องรัน <strong>local-agent/start.bat</strong> บนเครื่อง POS ก่อน

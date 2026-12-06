@@ -39,8 +39,11 @@ class Receipt extends BaseController
             'agentPort'      => setting('agent_port', '9991'),
             'agentToken'     => setting('agent_token', ''),
             // เปิดลิ้นชักพร้อมพิมพ์สลิป (เมื่อรับเงินสดจริง: บิลเงินสด หรือขายเชื่อที่มีมัดจำ)
+            // ตัวเลือก drawer_skip_exact: บิลเงินสดที่รับเงินพอดี (ไม่มีเงินทอน) ไม่ต้องเด้งลิ้นชัก
             'agentOpenDrawer'=> setting('agent_open_on_checkout', '0') === '1'
-                                 && (($sale['payment_method'] ?? 'cash') === 'cash'
+                                 && ((($sale['payment_method'] ?? 'cash') === 'cash'
+                                      && ! (setting('drawer_skip_exact', '0') === '1'
+                                            && (float) $sale['change_amount'] <= 0))
                                      || (($sale['payment_method'] ?? '') === 'credit'
                                          && (float) $sale['paid_amount'] > 0)),
         ]);
