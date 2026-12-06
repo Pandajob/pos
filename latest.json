@@ -1,8 +1,8 @@
 {
-    "version":  "2026.08.30.1",
-    "released":  "2026-08-30",
-    "notes":  "สลิป 80mm บอกประเภทการชำระเงิน (เงินสด/เงินโอน/เงินเชื่อ) + แก้ลิ้นชักไม่เปิดตอนพิมพ์สลิป",
-    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.08.30.1.zip",
-    "sha256":  "b6e11bb99f6bed0c845f67b9d628986c07d94aa965adc8249b190bfd86372b7d",
+    "version":  "2026.12.06.1",
+    "released":  "2026-12-06",
+    "notes":  "ตัวเลือกไม่เปิดลิ้นชักเมื่อรับเงินพอดี (ไม่มีเงินทอน)",
+    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.12.06.1.zip",
+    "sha256":  "e1c9425ac7301c93eb62ce4031b806ed366c01db516e63c5846e5304d8aaf266",
     "count":  868
 }
