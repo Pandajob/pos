@@ -1,0 +1,8 @@
+# Only public/ may be reached from a browser.
+# Everything else here (.env, local-agent/config.json, *.sql, backup/, ...)
+# holds passwords, tokens or customer data and must never be served.
+# If mod_rewrite is missing this file fails closed (HTTP 500), on purpose.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^$ /pos/public/ [R=302,L]
+RewriteRule !^public(/|$) - [F,L]
