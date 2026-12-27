@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.27.1",
+    "version":  "2026.12.27.2",
     "released":  "2026-12-27",
-    "notes":  "ปรับปรุงความปลอดภัยของเว็บเซิร์ฟเวอร์",
-    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.12.27.1.zip",
-    "sha256":  "099d6adc64312e2944b1bfffc9845a6bfffbb214a58f53af68c7d701d6ae29aa",
-    "count":  869
+    "notes":  "เพิ่มระบบสำรองฐานข้อมูลอัตโนมัติทุกวัน",
+    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.12.27.2.zip",
+    "sha256":  "669f6479bceb08cb47e6f940ae762047965c2c5c2e58136e44722031f246abd4",
+    "count":  870
 }
