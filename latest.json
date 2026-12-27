@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.06.1",
-    "released":  "2026-12-06",
-    "notes":  "ตัวเลือกไม่เปิดลิ้นชักเมื่อรับเงินพอดี (ไม่มีเงินทอน)",
-    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.12.06.1.zip",
-    "sha256":  "e1c9425ac7301c93eb62ce4031b806ed366c01db516e63c5846e5304d8aaf266",
-    "count":  868
+    "version":  "2026.12.27.1",
+    "released":  "2026-12-27",
+    "notes":  "ปรับปรุงความปลอดภัยของเว็บเซิร์ฟเวอร์",
+    "zip":  "https://raw.githubusercontent.com/Pandajob/pos/main/releases/pos-update-2026.12.27.1.zip",
+    "sha256":  "099d6adc64312e2944b1bfffc9845a6bfffbb214a58f53af68c7d701d6ae29aa",
+    "count":  869
 }
